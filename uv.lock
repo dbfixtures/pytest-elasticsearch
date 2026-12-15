@@ -272,7 +272,7 @@ wheels = [
 
 [[package]]
 name = "elasticsearch"
-version = "9.5.1"
+version = "9.6.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio" },
@@ -281,9 +281,9 @@ dependencies = [
     { name = "sniffio" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/aa/b7/87bce7be89c822a63608e3c946a80d99fce1066ce9e9691bcb6b8ef57631/elasticsearch-9.5.1.tar.gz", hash = "sha256:98210cd96c256dd9936f58e1c762aba94da7db7d38d058bb0fbaf7e4b9567146", size = 930439, upload-time = "2026-09-09T20:17:03.842Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/54/de/e091722dab4a595c6b2124318f6d1c30efdfd0793942a38e8de1f7102918/elasticsearch-9.6.0.tar.gz", hash = "sha256:eec53c1239ac1aa6f845d17aebd838c7dff1dceeb026e9c76a6e5495a37b5e03", size = 970720, upload-time = "2026-12-07T16:53:16.439Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/78/6e/047d517a64249abd0a1b5b8c9f8244e3bf48c6916d5a68e9c76c52fc266d/elasticsearch-9.5.1-py3-none-any.whl", hash = "sha256:a980d8888ae70c03f0a1db6b2c5e3e39bf4e235abea737f522d2fd1d2d20bb99", size = 1018374, upload-time = "2026-09-09T20:17:00.18Z" },
+    { url = "https://files.pythonhosted.org/packages/3c/41/a89de608b8256c5bb8ad5a566e7eefbd0d6d3b1be769b9ee65c6dc15d631/elasticsearch-9.6.0-py3-none-any.whl", hash = "sha256:c1cd152ae4879c353cfe0c82f539bc32863ef6c892a61d0e4977a7d3dcee98ad", size = 1051597, upload-time = "2026-12-07T16:53:13.509Z" },
 ]
 
 [[package]]
@@ -734,7 +734,7 @@ requires-dist = [
 [package.metadata.requires-dev]
 dev = [
     { name = "coverage", specifier = "==7.18.0" },
-    { name = "elasticsearch", specifier = "==9.5.1" },
+    { name = "elasticsearch", specifier = "==9.6.0" },
     { name = "mirakuru", specifier = "==4.0.0" },
     { name = "mock", specifier = "==5.2.0" },
     { name = "mypy", marker = "implementation_name == 'cpython'", specifier = "==2.4.1" },
