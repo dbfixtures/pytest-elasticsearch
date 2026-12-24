@@ -51,7 +51,7 @@ pytest_elasticsearch = "pytest_elasticsearch.plugin"
 [dependency-groups]
 dev = [
     "coverage==7.18.0",
-    "elasticsearch==9.6.1",
+    "elasticsearch==9.6.2",
     "mirakuru==4.0.0",
     "mock==5.2.0",
     "mypy==2.4.1; implementation_name=='cpython'",
